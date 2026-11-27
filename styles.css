@@ -1,0 +1,74 @@
+/* Cyborg Chassis Custom Styles */
+body {
+  background-color: #05070c;
+  color: #f1f5f9;
+  font-family: 'Syne', sans-serif;
+  overflow-x: hidden;
+  margin: 0;
+}
+
+/* Cyberpunk Scanlines */
+.scanlines::before {
+  content: " ";
+  display: block;
+  position: fixed;
+  top: 0; left: 0; bottom: 0; right: 0;
+  background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 60, 0.02), rgba(0, 240, 255, 0.01), rgba(0, 0, 0, 0));
+  z-index: 50;
+  background-size: 100% 3px, 6px 100%;
+  pointer-events: none;
+}
+
+/* Grid pattern */
+.cyber-grid {
+  background-image: 
+    linear-gradient(to right, rgba(26, 34, 52, 0.4) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(26, 34, 52, 0.4) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* HUD Corner Brackets */
+.hud-box {
+  position: relative;
+}
+.hud-box::before, .hud-box::after {
+  content: '';
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  pointer-events: none;
+}
+.hud-box::before {
+  top: -2px; left: -2px;
+  border-top: 2px solid #00f0ff;
+  border-left: 2px solid #00f0ff;
+}
+.hud-box::after {
+  bottom: -2px; right: -2px;
+  border-bottom: 2px solid #ff003c;
+  border-right: 2px solid #ff003c;
+}
+
+/* Interactive Anatomy Hotspots */
+.hotspot {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  cursor: pointer;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.hotspot:hover .hotspot-ring {
+  transform: scale(1.4);
+  border-color: #00f0ff;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #05070c;
+}
+::-webkit-scrollbar-thumb {
+  background: #ff003c;
+  border-radius: 3px;
+}
