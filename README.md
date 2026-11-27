@@ -49,4 +49,3 @@ npx serve .
 Visit `http://localhost:3000`
 
 ---
-ng (Google Drive)**: Screen record a 60–90 second walkthrough (demonstrating the anatomy scanner hotspots, module overclocking, and chassis configuratoGoogle Drive permissions to **"Anyone with the link can view"**, and submit!
