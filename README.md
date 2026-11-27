@@ -49,8 +49,4 @@ npx serve .
 Visit `http://localhost:3000`
 
 ---
-
-## 📹 Submission Checklist
-- [x] **Codebase**: Modern, responsive, clean, and self-contained.
-- [ ] **GitHub Repository**: Push this directory to your GitHub account.
-- [ ] **Demo Recording (Google Drive)**: Screen record a 60–90 second walkthrough (demonstrating the anatomy scanner hotspots, module overclocking, and chassis configurator), set Google Drive permissions to **"Anyone with the link can view"**, and submit!
+ng (Google Drive)**: Screen record a 60–90 second walkthrough (demonstrating the anatomy scanner hotspots, module overclocking, and chassis configuratoGoogle Drive permissions to **"Anyone with the link can view"**, and submit!
